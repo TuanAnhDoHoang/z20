@@ -1,0 +1,9 @@
+[submodule "client"]
+	path = client
+	url = https://github.com/TuanAnhDoHoang/zero-to-one-app
+[submodule "contract"]
+	path = contract
+	url = https://github.com/TuanAnhDoHoang/z20_contract
+[submodule "node_server"]
+	path = node_server
+	url = https://github.com/TuanAnhDoHoang/z20_nserver
