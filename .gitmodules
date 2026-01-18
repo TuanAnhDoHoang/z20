@@ -7,3 +7,6 @@
 [submodule "node_server"]
 	path = node_server
 	url = https://github.com/TuanAnhDoHoang/z20_nserver
+[submodule "rust_server"]
+	path = rust_server
+	url = https://github.com/TuanAnhDoHoang/z20_server.git
